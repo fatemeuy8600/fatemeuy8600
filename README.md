@@ -1,4 +1,7 @@
-## Hi there 👋
+Hi 👋 I'm Fatemeh  
+Web Designer | WordPress 🌱  
+Learning by building real projects
+
 
 <!--
 **fatemeuy8600/fatemeuy8600** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
